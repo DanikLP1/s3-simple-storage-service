@@ -34,7 +34,7 @@ graph TD
 ## 🚀 Быстрый старт ##
 **1. Установка и запуск**
 ``` bash
-git clone https://github.com/USERNAME/s3-storage-service.git
+git clone https://github.com/DanikLP1/s3-storage-service.git
 cd s3-storage-service
 go run ./cmd/s3mini
 ```
